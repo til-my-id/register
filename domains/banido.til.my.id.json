@@ -1,0 +1,12 @@
+{
+  "subdomain": "banido",
+  "domain": "til.my.id",
+  "email_or_discord": "@ryztyl",
+  "github_username": "reiitejii9-bit",
+  "description": "BANIDO-C1NZ4 public web application",
+  "records": {
+    "CNAME": [
+      "banido-c1nz4.pages.dev"
+    ]
+  }
+}
