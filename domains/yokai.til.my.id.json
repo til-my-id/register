@@ -1,0 +1,18 @@
+{
+  "domain": "yokai.til.my.id",
+  "email_or_discord": "yanuar2026",
+  "github_username": "yokaimo",
+  "description": "Subdomain pribadi untuk email Zoho Mail dan proyek pribadi",
+  "records": {
+    "TXT": ["zoho-verification-pending"]
+  }
+}
+
+
+
+
+
+
+
+
+
