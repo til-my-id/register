@@ -1,0 +1,15 @@
+{
+  "domain": "xueqiu520.til.my.id",
+  "description": "Personal email receiving domain via Cloudflare Email Routing",
+  "owner": {
+    "username": "Hua52-wq",
+    "email": "cloudandtea@163.com"
+  },
+  "record": {
+    "MX": [
+      "route1.mx.cloudflare.net",
+      "route2.mx.cloudflare.net",
+      "route3.mx.cloudflare.net"
+    ]
+  }
+}
