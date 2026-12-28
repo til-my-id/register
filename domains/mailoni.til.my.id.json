@@ -1,0 +1,10 @@
+{
+  "subdomain": "mailoni",
+  "domain": "til.my.id",
+  "email_or_discord": "nomadframeslens@gmail.com",
+  "github_username": "nomadframeslens-web",
+  "description": "Personal temp-mail project (receiving only).",
+  "records": {
+    "MX": ["receive-euw1.forge.rmta.net"]
+  }
+}
